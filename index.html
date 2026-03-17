@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>QuickBite Restaurant</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+    <header>
+        <h1>QuickBite Menu</h1>
+    </header>
+
+    <main class="container">
+        <section class="menu">
+            <div class="menu-item">
+                <span>🍔 Burger ($10)</span>
+                <button onclick="addToCart('Burger', 10)">Add to Order</button>
+            </div>
+            <div class="menu-item">
+                <span>🍕 Pizza ($15)</span>
+                <button onclick="addToCart('Pizza', 15)">Add to Order</button>
+            </div>
+            <div class="menu-item">
+                <span>🥗 Salad ($8)</span>
+                <button onclick="addToCart('Salad', 8)">Add to Order</button>
+            </div>
+        </section>
+
+        <section class="cart">
+            <h2>Your Order</h2>
+            <ul id="cart-items">
+                </ul>
+            <p><strong>Total: $<span id="total-price">0</span></strong></p>
+            <button id="checkout-btn" onclick="checkout()">Place Order</button>
+        </section>
+    </main>
+
+    <script src="index.js"></script>
+</body>
+</html>
